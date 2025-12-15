@@ -1,0 +1,43 @@
+Top 5 chars by Total Frequency Across All Dynasties
+============================================================
+
+1. char: 不 (Total Frequency: 0.059641)
+------------------------------------------------------------
+  Han   : Sentiment=0.9155, Frequency=0.019539
+  Tang  : Sentiment=0.8284, Frequency=0.010849
+  Song  : Sentiment=0.8497, Frequency=0.007343
+  Yuan  : Sentiment=0.8075, Frequency=0.013132
+  Qing  : Sentiment=0.8537, Frequency=0.008778
+
+2. char: 人 (Total Frequency: 0.047193)
+------------------------------------------------------------
+  Han   : Sentiment=0.8930, Frequency=0.010119
+  Tang  : Sentiment=0.8511, Frequency=0.010092
+  Song  : Sentiment=0.8858, Frequency=0.010513
+  Yuan  : Sentiment=0.8212, Frequency=0.008423
+  Qing  : Sentiment=0.9032, Frequency=0.008046
+
+3. char: 一 (Total Frequency: 0.038578)
+------------------------------------------------------------
+  Han   : Sentiment=0.8399, Frequency=0.005583
+  Tang  : Sentiment=0.7706, Frequency=0.006896
+  Song  : Sentiment=0.8696, Frequency=0.006099
+  Yuan  : Sentiment=0.8222, Frequency=0.008894
+  Qing  : Sentiment=0.8610, Frequency=0.011105
+
+4. char: 风 (Total Frequency: 0.033441)
+------------------------------------------------------------
+  Han   : Sentiment=0.9283, Frequency=0.003140
+  Tang  : Sentiment=0.8364, Frequency=0.005509
+  Song  : Sentiment=0.8852, Frequency=0.009389
+  Yuan  : Sentiment=0.8233, Frequency=0.004364
+  Qing  : Sentiment=0.8596, Frequency=0.011039
+
+5. char: 天 (Total Frequency: 0.029155)
+------------------------------------------------------------
+  Han   : Sentiment=0.9128, Frequency=0.008025
+  Tang  : Sentiment=0.8375, Frequency=0.005803
+  Song  : Sentiment=0.8894, Frequency=0.005497
+  Yuan  : Sentiment=0.8404, Frequency=0.004044
+  Qing  : Sentiment=0.8911, Frequency=0.005785
+
